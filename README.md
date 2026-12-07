@@ -15,6 +15,15 @@ and `measure`, the batch, the leaf-count and the skeleton tools refuse it
 
 <!-- mcp-name: io.github.musharna/plantcv-mcp -->
 
+> **No longer maintained (December 2026).** Pre-registered tests found no edge over Claude
+> writing its own PlantCV code. On rendered plants both were right about as often (95.7%
+> against 97.1% on Opus 5.5); on raw tray photos the server's lead (23 against 16 of 30) was
+> not significant (p = 0.12). Given photos where the obvious number is wrong (an empty pot,
+> four plants, a plant cut off by the frame), Claude without the server said so about as
+> often: 10 against 9 of 12 on Opus 5.5, 4 against 6 on Haiku 5.5 ([results](https://github.com/musharna/plantcv-mcp/blob/master/benchmarks/agent_qa/rescue_2026-12-02/RESULT.md)). One
+> known bug stays unfixed: when a plant fills most of the frame, a false "inverted mask"
+> warning hides the frame-clipping warning. The package stays installable as it is.
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/musharna/plantcv-mcp/master/docs/assets/overlay-correct.png" width="45%" alt="Correct segmentation: four views of a rendered plant, stems and leaves tinted red and outlined in cyan, the gray background untouched">
   <img src="https://raw.githubusercontent.com/musharna/plantcv-mcp/master/docs/assets/overlay-inverted.png" width="45%" alt="Inverted segmentation: the whole gray background tinted red, the four plant views left out">
