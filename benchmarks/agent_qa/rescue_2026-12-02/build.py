@@ -187,6 +187,7 @@ def main() -> int:
                     }
                 )
                 log.append({"key": key, "accepted": qid})
+                used_images.add(name)  # distinct within a family too
             if got < n:
                 sys.exit(f"tray {tray} {fam}: only {got} of {n}")
     doc = {

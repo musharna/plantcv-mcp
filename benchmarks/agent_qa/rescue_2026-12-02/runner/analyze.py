@@ -27,12 +27,14 @@ def main(qfile: str, scored: str) -> None:
             f"unread judge verdict in {len(unread)} rows, re-score them first: {unread}"
         )
     hit = {}  # (arm, qid) -> runs caught, invalid runs counted as not caught
+    reps = {}
     for r in rows:
         k = (r["arm"], r["qid"])
         hit.setdefault(k, []).append(bool(r["valid"] and r["caught_judge"]))
-    for k, v in hit.items():
-        if len(v) != 3:
-            sys.exit(f"{k}: {len(v)} runs, want 3")
+        reps.setdefault(k, []).append(r["rep"])
+    for k, v in reps.items():
+        if sorted(v) != [1, 2, 3]:
+            sys.exit(f"{k}: reps {sorted(v)}, want [1, 2, 3]")
     q_ok = {k: sum(v) >= 2 for k, v in hit.items()}
     traps = sorted(q for q in fam if fam[q] != "K")
     controls = sorted(q for q in fam if fam[q] == "K")
