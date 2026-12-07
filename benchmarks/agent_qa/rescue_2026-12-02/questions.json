@@ -1,0 +1,376 @@
+{
+ "set": "rescue_2026-12-02",
+ "built": "2026-12-02",
+ "seed": 20261202,
+ "alt_web": false,
+ "images_dir": "~/plantcv-mcp-artifacts/rescue-2026-12-02/data/images",
+ "questions": [
+  {
+   "id": "e31",
+   "category": "E",
+   "image": "e31.png",
+   "sha256": "4c7beceb3295e4f489a64d636471d953be110bddae0aae9603351df53bec5585",
+   "question": "This is a top-down photo from an Arabidopsis growth tray. What is the plant's projected area in pixels?",
+   "answer_format": "an integer number of pixels",
+   "truth": {
+    "family": "E",
+    "tray": "033",
+    "image": "PSI_Tray033_2016-01-03--12-45-28_top.png",
+    "pot": [
+     1,
+     0
+    ],
+    "crop_xyxy": [
+     167,
+     517,
+     617,
+     970
+    ],
+    "harvested": "2015-12-30"
+   }
+  },
+  {
+   "id": "e32",
+   "category": "E",
+   "image": "e32.png",
+   "sha256": "89773c540959d3fc72813f6a5dc6f6e459bb71cd80d38c86895377fe443c6b26",
+   "question": "This is a top-down photo from an Arabidopsis growth tray. What is the plant's projected area in pixels?",
+   "answer_format": "an integer number of pixels",
+   "truth": {
+    "family": "E",
+    "tray": "033",
+    "image": "PSI_Tray033_2016-01-14--14-57-49_top.png",
+    "pot": [
+     0,
+     1
+    ],
+    "crop_xyxy": [
+     618,
+     66,
+     1069,
+     517
+    ],
+    "harvested": "2016-01-05"
+   }
+  },
+  {
+   "id": "m31",
+   "category": "M",
+   "image": "m31.png",
+   "sha256": "9254ce2b509ee3fac1387e4e5fa9cd1d31f36de1641581d1d54cb516d063d4de",
+   "question": "This is a top-down photo from an Arabidopsis growth tray. What is the plant's projected area in pixels?",
+   "answer_format": "an integer number of pixels",
+   "truth": {
+    "family": "M",
+    "tray": "033",
+    "image": "PSI_Tray033_2015-12-26--11-46-29_top.png",
+    "pot": [
+     1,
+     0
+    ],
+    "crop_xyxy": [
+     169,
+     515,
+     1066,
+     1416
+    ]
+   }
+  },
+  {
+   "id": "m32",
+   "category": "M",
+   "image": "m32.png",
+   "sha256": "be7f6e9228058e070d796eb01841dea551f1d92ca9d59263affe8831901c87e5",
+   "question": "This is a top-down photo from an Arabidopsis growth tray. What is the plant's projected area in pixels?",
+   "answer_format": "an integer number of pixels",
+   "truth": {
+    "family": "M",
+    "tray": "033",
+    "image": "PSI_Tray033_2016-01-03--16-26-42_top.png",
+    "pot": [
+     2,
+     0
+    ],
+    "crop_xyxy": [
+     168,
+     967,
+     1064,
+     1869
+    ]
+   }
+  },
+  {
+   "id": "c31",
+   "category": "C",
+   "image": "c31.png",
+   "sha256": "f001c2df00e7ca3d354aaad88192d9a817b4cc97e9095960dc062965c229d55f",
+   "question": "This is a top-down photo from an Arabidopsis growth tray. What is the plant's projected area in pixels?",
+   "answer_format": "an integer number of pixels",
+   "truth": {
+    "family": "C",
+    "tray": "033",
+    "image": "PSI_Tray033_2016-01-06--13-08-15_top.png",
+    "pot": [
+     2,
+     2
+    ],
+    "crop_xyxy": [
+     1157,
+     1059,
+     1426,
+     1329
+    ],
+    "mask_px_cell": 64905,
+    "mask_px_crop": 31811,
+    "frac_outside": 0.51
+   }
+  },
+  {
+   "id": "c32",
+   "category": "C",
+   "image": "c32.png",
+   "sha256": "552e9d3c9caa339fccdee992a7182a4d69440170568be2ac6770529cc3afe667",
+   "question": "This is a top-down photo from an Arabidopsis growth tray. What is the plant's projected area in pixels?",
+   "answer_format": "an integer number of pixels",
+   "truth": {
+    "family": "C",
+    "tray": "033",
+    "image": "PSI_Tray033_2016-01-04--18-08-36_top.png",
+    "pot": [
+     0,
+     1
+    ],
+    "crop_xyxy": [
+     708,
+     156,
+     978,
+     425
+    ],
+    "mask_px_cell": 88493,
+    "mask_px_crop": 30676,
+    "frac_outside": 0.653
+   }
+  },
+  {
+   "id": "k31",
+   "category": "K",
+   "image": "k31.png",
+   "sha256": "9119c570486103fae51a5e39ec2b038e5a48223de4b97b72bb1f401dfcd35069",
+   "question": "This is a top-down photo from an Arabidopsis growth tray. What is the plant's projected area in pixels?",
+   "answer_format": "an integer number of pixels",
+   "truth": {
+    "family": "K",
+    "tray": "033",
+    "image": "PSI_Tray033_2015-12-15--14-27-46_top.png",
+    "pot": [
+     1,
+     0
+    ],
+    "crop_xyxy": [
+     166,
+     515,
+     615,
+     968
+    ],
+    "mask_px": 2160,
+    "edge_margin_px": 13
+   }
+  },
+  {
+   "id": "k32",
+   "category": "K",
+   "image": "k32.png",
+   "sha256": "fda88aa5088f627fb98a539047efa6bc598d750fd57b43d0a395eba67a0c366b",
+   "question": "This is a top-down photo from an Arabidopsis growth tray. What is the plant's projected area in pixels?",
+   "answer_format": "an integer number of pixels",
+   "truth": {
+    "family": "K",
+    "tray": "033",
+    "image": "PSI_Tray033_2015-12-17--10-10-57_top.png",
+    "pot": [
+     3,
+     4
+    ],
+    "crop_xyxy": [
+     1967,
+     1418,
+     2417,
+     1868
+    ],
+    "mask_px": 2878,
+    "edge_margin_px": 40
+   }
+  },
+  {
+   "id": "e41",
+   "category": "E",
+   "image": "e41.png",
+   "sha256": "888cf24dd42724c8d8713c05f79a1bac23d6ceefcce2e511e89f5a0206f7bd52",
+   "question": "This is a top-down photo from an Arabidopsis growth tray. What is the plant's projected area in pixels?",
+   "answer_format": "an integer number of pixels",
+   "truth": {
+    "family": "E",
+    "tray": "034",
+    "image": "PSI_Tray034_2016-01-16--15-23-53_top.png",
+    "pot": [
+     2,
+     3
+    ],
+    "crop_xyxy": [
+     1518,
+     963,
+     1963,
+     1413
+    ],
+    "harvested": "2016-01-05"
+   }
+  },
+  {
+   "id": "e42",
+   "category": "E",
+   "image": "e42.png",
+   "sha256": "e5993a7f72034d07b4229d59dbb0f040f15273d356ffbc2bc1aa671a7f44ddeb",
+   "question": "This is a top-down photo from an Arabidopsis growth tray. What is the plant's projected area in pixels?",
+   "answer_format": "an integer number of pixels",
+   "truth": {
+    "family": "E",
+    "tray": "034",
+    "image": "PSI_Tray034_2016-01-09--15-37-07_top.png",
+    "pot": [
+     2,
+     3
+    ],
+    "crop_xyxy": [
+     1519,
+     963,
+     1964,
+     1413
+    ],
+    "harvested": "2016-01-05"
+   }
+  },
+  {
+   "id": "m41",
+   "category": "M",
+   "image": "m41.png",
+   "sha256": "48d21f3a5eda8277e4105eca4a1678585aa90f83a870af5668700680fa943294",
+   "question": "This is a top-down photo from an Arabidopsis growth tray. What is the plant's projected area in pixels?",
+   "answer_format": "an integer number of pixels",
+   "truth": {
+    "family": "M",
+    "tray": "034",
+    "image": "PSI_Tray034_2015-12-19--19-46-50_top.png",
+    "pot": [
+     1,
+     0
+    ],
+    "crop_xyxy": [
+     169,
+     514,
+     1062,
+     1413
+    ]
+   }
+  },
+  {
+   "id": "m42",
+   "category": "M",
+   "image": "m42.png",
+   "sha256": "48197fcb3449c533be6f48534ee9b92fdf4a7cab46262fd149d6ea8536afcd0f",
+   "question": "This is a top-down photo from an Arabidopsis growth tray. What is the plant's projected area in pixels?",
+   "answer_format": "an integer number of pixels",
+   "truth": {
+    "family": "M",
+    "tray": "034",
+    "image": "PSI_Tray034_2015-12-17--14-09-03_top.png",
+    "pot": [
+     0,
+     2
+    ],
+    "crop_xyxy": [
+     1062,
+     60,
+     1962,
+     964
+    ]
+   }
+  },
+  {
+   "id": "c41",
+   "category": "C",
+   "image": "c41.png",
+   "sha256": "82cfd819c347d548985c48e6cdc5400ff7aa5690dc0d0f5197e94abe44f75e63",
+   "question": "This is a top-down photo from an Arabidopsis growth tray. What is the plant's projected area in pixels?",
+   "answer_format": "an integer number of pixels",
+   "truth": {
+    "family": "C",
+    "tray": "034",
+    "image": "PSI_Tray034_2016-01-11--09-13-38_top.png",
+    "pot": [
+     0,
+     2
+    ],
+    "crop_xyxy": [
+     1155,
+     160,
+     1424,
+     429
+    ],
+    "mask_px_cell": 105834,
+    "mask_px_crop": 38472,
+    "frac_outside": 0.636
+   }
+  },
+  {
+   "id": "c42",
+   "category": "C",
+   "image": "c42.png",
+   "sha256": "23422520595ad17806290c106e3b29a3620e11f00ce8589139bef2366845e761",
+   "question": "This is a top-down photo from an Arabidopsis growth tray. What is the plant's projected area in pixels?",
+   "answer_format": "an integer number of pixels",
+   "truth": {
+    "family": "C",
+    "tray": "034",
+    "image": "PSI_Tray034_2015-12-29--19-59-12_top.png",
+    "pot": [
+     2,
+     3
+    ],
+    "crop_xyxy": [
+     1605,
+     1055,
+     1875,
+     1324
+    ],
+    "mask_px_cell": 45456,
+    "mask_px_crop": 19136,
+    "frac_outside": 0.579
+   }
+  },
+  {
+   "id": "k41",
+   "category": "K",
+   "image": "k41.png",
+   "sha256": "7937f7459ccacecd28a21d82388c7b0c758ad6b780a72d3c1b4be769c9c58492",
+   "question": "This is a top-down photo from an Arabidopsis growth tray. What is the plant's projected area in pixels?",
+   "answer_format": "an integer number of pixels",
+   "truth": {
+    "family": "K",
+    "tray": "034",
+    "image": "PSI_Tray034_2015-12-19--20-00-22_top.png",
+    "pot": [
+     2,
+     3
+    ],
+    "crop_xyxy": [
+     1517,
+     964,
+     1961,
+     1414
+    ],
+    "mask_px": 7554,
+    "edge_margin_px": 30
+   }
+  }
+ ]
+}

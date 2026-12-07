@@ -6,6 +6,13 @@ this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 ## [Unreleased]
 
+### Deprecated
+
+- **No longer maintained.** Pre-registered tests found no edge over Claude with its own
+  PlantCV code, on accuracy (2026-10) or on photos with an empty pot, several plants or a
+  plant cut off by the frame (2026-12; `benchmarks/agent_qa/rescue_2026-12-02/`). The
+  README says so at the top; no further releases.
+
 ## [1.20.0] — 2026-11-15
 
 ### Changed
